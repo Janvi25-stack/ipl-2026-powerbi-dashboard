@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard built from ball-by-ball IPL 2026 data.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](final%20.png)
 
 ## Demo
 [Watch the demo video](demo/IPL_dashboard_full_demo.mp4)
