@@ -5,7 +5,7 @@ An interactive Power BI dashboard built from ball-by-ball IPL 2026 data.
 ![Dashboard](final%20.png)
 
 ## Demo
-[Watch the demo video](demo/IPL_dashboard_full_demo.mp4)
+[Watch the demo video](https://drive.google.com/file/d/1r3--g36vmV0jQHCPr82MMyYurvkjro-5/view?usp=drive_link)
 
 ## Key Questions Answered
 - Which teams scored the most runs?
